@@ -688,6 +688,12 @@
       "format": "spot_mistake",
       "date": "2026-12-01",
       "source": "fresh"
+    },
+    {
+      "topic": "On cloud nine",
+      "format": "illustrated_pun",
+      "date": "2026-12-02",
+      "source": "fresh"
     }
   ],
   "avoid": [
