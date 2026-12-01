@@ -6,6 +6,11 @@
       "date": "2026-11-29",
       "format": "vocab_spotlight",
       "title": "Body part: leg"
+    },
+    {
+      "date": "2026-12-01",
+      "format": "spot_mistake",
+      "title": "Job vs work"
     }
   ]
 }

@@ -682,6 +682,12 @@
       "format": "vocab_spotlight",
       "date": "2026-11-29",
       "source": "fresh"
+    },
+    {
+      "topic": "Job vs work",
+      "format": "spot_mistake",
+      "date": "2026-12-01",
+      "source": "fresh"
     }
   ],
   "avoid": [
