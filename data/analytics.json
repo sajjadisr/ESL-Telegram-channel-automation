@@ -4315,5 +4315,24 @@
     "views": null,
     "forwards": null,
     "reactions": null
+  },
+  {
+    "date": "2026-12-05",
+    "question": "خیلیا وقتی می‌خوان بگن «دیگه وقتشه راه بیفتیم و بریم»، این اصطلاح رو اشتباه می‌گن! برای کامل کردن جمله کدوم کلمه درسته؟\n\n\"It's late, we should hit the ________.\"",
+    "format": "quiz",
+    "is_quiz": true,
+    "vote_count": 0,
+    "rolling_avg_votes_before_this_post": 0.75,
+    "correct_rate": null,
+    "reward_score": 0.0,
+    "experiment_id": "hook_style_v1",
+    "variant_label": "statement_hook",
+    "extra_channel_delivery": {
+      "eitaa": "delivered",
+      "bale": "delivered"
+    },
+    "message_id": 235,
+    "views": null,
+    "forwards": null
   }
 ]

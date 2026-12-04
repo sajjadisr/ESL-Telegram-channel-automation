@@ -1,26 +1,5 @@
 {
-  "week_start": "2026-11-28",
-  "theme_category": "Vocabulary",
-  "posts_this_week": [
-    {
-      "date": "2026-11-29",
-      "format": "vocab_spotlight",
-      "title": "Body part: leg"
-    },
-    {
-      "date": "2026-12-01",
-      "format": "spot_mistake",
-      "title": "Job vs work"
-    },
-    {
-      "date": "2026-12-02",
-      "format": "illustrated_pun",
-      "title": "On cloud nine"
-    },
-    {
-      "date": "2026-12-04",
-      "format": "quiz",
-      "title": "کوییز: On cloud nine, Job vs work, Body part: leg"
-    }
-  ]
+  "week_start": "2026-12-05",
+  "theme_category": "Grammar",
+  "posts_this_week": []
 }
