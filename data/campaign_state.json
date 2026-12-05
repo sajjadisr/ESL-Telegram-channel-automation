@@ -6,6 +6,11 @@
       "date": "2026-12-05",
       "format": "micro_scene",
       "title": "Body part: leg"
+    },
+    {
+      "date": "2026-12-05",
+      "format": "progress_recap",
+      "title": "Progress recap"
     }
   ]
 }
