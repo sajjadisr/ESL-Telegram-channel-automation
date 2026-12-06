@@ -700,6 +700,12 @@
       "format": "micro_scene",
       "date": "2026-12-05",
       "source": "review"
+    },
+    {
+      "topic": "Body part: ear",
+      "format": "vocab_spotlight",
+      "date": "2026-12-06",
+      "source": "fresh"
     }
   ],
   "avoid": [

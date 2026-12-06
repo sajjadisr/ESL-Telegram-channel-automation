@@ -11,6 +11,11 @@
       "date": "2026-12-05",
       "format": "progress_recap",
       "title": "Progress recap"
+    },
+    {
+      "date": "2026-12-06",
+      "format": "vocab_spotlight",
+      "title": "Body part: ear"
     }
   ]
 }
