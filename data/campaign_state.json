@@ -16,6 +16,11 @@
       "date": "2026-12-06",
       "format": "vocab_spotlight",
       "title": "Body part: ear"
+    },
+    {
+      "date": "2026-12-08",
+      "format": "spot_mistake",
+      "title": "Married to (not married with)"
     }
   ]
 }

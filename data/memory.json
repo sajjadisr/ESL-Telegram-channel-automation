@@ -706,6 +706,12 @@
       "format": "vocab_spotlight",
       "date": "2026-12-06",
       "source": "fresh"
+    },
+    {
+      "topic": "Married to (not married with)",
+      "format": "spot_mistake",
+      "date": "2026-12-08",
+      "source": "fresh"
     }
   ],
   "avoid": [
