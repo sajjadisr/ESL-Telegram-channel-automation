@@ -1,1 +1,19 @@
-[]
+[
+  {
+    "message_id": 242,
+    "question": "کدوم گزینه برای جای خالی این جمله درسته؟ (گرامر این هفته رو یادته؟)\n\n\"Sarah is married _____ David.\"",
+    "is_quiz": true,
+    "correct_index": 1,
+    "sent_date": "2026-12-11",
+    "first_attempt_date": "2026-12-11",
+    "retry_count": 0,
+    "theme_category": "Grammar",
+    "topic_category": "Idioms",
+    "experiment_id": "hook_style_v1",
+    "variant_label": "direct_question_hook",
+    "extra_channel_delivery": {
+      "eitaa": "delivered",
+      "bale": "delivered"
+    }
+  }
+]
