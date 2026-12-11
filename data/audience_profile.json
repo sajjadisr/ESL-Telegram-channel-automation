@@ -1,8 +1,8 @@
 {
   "weak_categories": [],
   "strong_categories": [
-    "Common mistakes",
     "Idioms",
+    "Common mistakes",
     "Vocabulary"
   ],
   "quiz_accuracy_history": [
@@ -18,7 +18,8 @@
     100.0,
     100.0,
     100.0,
+    100.0,
     100.0
   ],
-  "avg_quiz_accuracy": 92.3
+  "avg_quiz_accuracy": 92.9
 }

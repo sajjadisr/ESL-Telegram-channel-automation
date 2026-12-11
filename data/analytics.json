@@ -4454,5 +4454,24 @@
     "views": null,
     "forwards": null,
     "reactions": null
+  },
+  {
+    "date": "2026-12-12",
+    "question": "کدوم گزینه برای جای خالی این جمله درسته؟ (گرامر این هفته رو یادته؟)\n\n\"Sarah is married _____ David.\"",
+    "format": "quiz",
+    "is_quiz": true,
+    "vote_count": 1,
+    "rolling_avg_votes_before_this_post": 0.625,
+    "correct_rate": 100.0,
+    "reward_score": 0.9,
+    "experiment_id": "hook_style_v1",
+    "variant_label": "direct_question_hook",
+    "extra_channel_delivery": {
+      "eitaa": "delivered",
+      "bale": "delivered"
+    },
+    "message_id": 242,
+    "views": null,
+    "forwards": null
   }
 ]

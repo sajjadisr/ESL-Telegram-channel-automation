@@ -1,41 +1,5 @@
 {
-  "week_start": "2026-12-05",
-  "theme_category": "Grammar",
-  "posts_this_week": [
-    {
-      "date": "2026-12-05",
-      "format": "micro_scene",
-      "title": "Body part: leg"
-    },
-    {
-      "date": "2026-12-05",
-      "format": "progress_recap",
-      "title": "Progress recap"
-    },
-    {
-      "date": "2026-12-06",
-      "format": "vocab_spotlight",
-      "title": "Body part: ear"
-    },
-    {
-      "date": "2026-12-08",
-      "format": "spot_mistake",
-      "title": "Married to (not married with)"
-    },
-    {
-      "date": "2026-12-09",
-      "format": "illustrated_pun",
-      "title": "Call it a day"
-    },
-    {
-      "date": "2026-12-09",
-      "format": "vocab_spotlight",
-      "title": "Break the ice"
-    },
-    {
-      "date": "2026-12-11",
-      "format": "quiz",
-      "title": "کوییز: Break the ice, Call it a day, Married to (not married with)"
-    }
-  ]
+  "week_start": "2026-12-12",
+  "theme_category": "Vocabulary",
+  "posts_this_week": []
 }
