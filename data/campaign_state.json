@@ -6,6 +6,11 @@
       "date": "2026-12-14",
       "format": "micro_scene",
       "title": "Break the ice"
+    },
+    {
+      "date": "2026-12-15",
+      "format": "spot_mistake",
+      "title": "Afraid of (not afraid from)"
     }
   ]
 }

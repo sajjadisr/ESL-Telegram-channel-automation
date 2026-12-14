@@ -730,6 +730,12 @@
       "format": "micro_scene",
       "date": "2026-12-14",
       "source": "review"
+    },
+    {
+      "topic": "Afraid of (not afraid from)",
+      "format": "spot_mistake",
+      "date": "2026-12-15",
+      "source": "fresh"
     }
   ],
   "avoid": [
