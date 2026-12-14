@@ -736,6 +736,12 @@
       "format": "spot_mistake",
       "date": "2026-12-15",
       "source": "fresh"
+    },
+    {
+      "topic": "Family: father",
+      "format": "vocab_spotlight",
+      "date": "2026-12-15",
+      "source": "review"
     }
   ],
   "avoid": [
