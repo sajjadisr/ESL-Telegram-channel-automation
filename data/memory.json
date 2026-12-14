@@ -724,6 +724,12 @@
       "format": "vocab_spotlight",
       "date": "2026-12-09",
       "source": "review"
+    },
+    {
+      "topic": "Break the ice",
+      "format": "micro_scene",
+      "date": "2026-12-14",
+      "source": "review"
     }
   ],
   "avoid": [
