@@ -1,6 +1,5 @@
 {
-  "date": "2026-12-15",
-  "gemini_draft_calls": 15,
-  "gemini_smart_calls": 12,
-  "groq_smart_calls": 3
+  "date": "2026-12-16",
+  "gemini_draft_calls": 2,
+  "groq_smart_calls": 1
 }

@@ -742,6 +742,12 @@
       "format": "vocab_spotlight",
       "date": "2026-12-15",
       "source": "review"
+    },
+    {
+      "topic": "Get cold feet",
+      "format": "illustrated_pun",
+      "date": "2026-12-16",
+      "source": "fresh"
     }
   ],
   "avoid": [
