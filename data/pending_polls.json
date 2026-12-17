@@ -1,1 +1,19 @@
-[]
+[
+  {
+    "message_id": 248,
+    "question": "خیلیا می‌گن \"I'm afraid from spiders\" اما این درست نیست. جمله درست اینه: \"I am afraid ___ spiders.\"",
+    "is_quiz": true,
+    "correct_index": 1,
+    "sent_date": "2026-12-18",
+    "first_attempt_date": "2026-12-18",
+    "retry_count": 0,
+    "theme_category": "Vocabulary",
+    "topic_category": "Grammar",
+    "experiment_id": "hook_style_v1",
+    "variant_label": "statement_hook",
+    "extra_channel_delivery": {
+      "eitaa": "delivered",
+      "bale": "delivered"
+    }
+  }
+]
