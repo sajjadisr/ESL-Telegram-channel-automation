@@ -139,5 +139,12 @@
     "date": "2026-12-12",
     "source": "auto_poll_harvest",
     "correct_rate": 100.0
+  },
+  {
+    "post_title": "خیلیا می‌گن \"I'm afraid from spiders\" اما این درست نیست. جمله درست اینه: \"I am afraid ___ spiders.\"",
+    "notes": "نظرسنجی «خیلیا می‌گن \"I'm afraid from spiders\" اما این درست نیست. جمله درست اینه: \"I am afraid ___ spiders.\"» با 1 رأی بسته شد. درصد پاسخ درست: 100٪. توزیع آرا: from=0، of=1، to=0، at=0",
+    "date": "2026-12-19",
+    "source": "auto_poll_harvest",
+    "correct_rate": 100.0
   }
 ]
