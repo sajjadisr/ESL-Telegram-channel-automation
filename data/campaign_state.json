@@ -11,6 +11,11 @@
       "date": "2026-12-21",
       "format": "micro_scene",
       "title": "Family: father"
+    },
+    {
+      "date": "2026-12-21",
+      "format": "progress_recap",
+      "title": "Progress recap"
     }
   ]
 }
