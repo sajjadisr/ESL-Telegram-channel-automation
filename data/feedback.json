@@ -146,5 +146,11 @@
     "date": "2026-12-19",
     "source": "auto_poll_harvest",
     "correct_rate": 100.0
+  },
+  {
+    "post_title": "این هفته گرامر گذشته ساده رو تمرین کردیم! توی این جمله کدوم کلمه درسته؟\n\n\"Yesterday, my father ________ a new car.\"",
+    "notes": "نظرسنجی «این هفته گرامر گذشته ساده رو تمرین کردیم! توی این جمله کدوم کلمه درسته؟\n\n\"Yesterday, my father ________ a new car.\"» با 0 رأی بسته شد. توزیع آرا: bought=0، buy=0، buyed=0، buys=0",
+    "date": "2026-12-26",
+    "source": "auto_poll_harvest"
   }
 ]
