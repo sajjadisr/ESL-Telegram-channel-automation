@@ -784,6 +784,12 @@
       "format": "micro_scene",
       "date": "2026-12-26",
       "source": "review"
+    },
+    {
+      "topic": "Depend on (not depend to)",
+      "format": "spot_mistake",
+      "date": "2026-12-29",
+      "source": "fresh"
     }
   ],
   "avoid": [
@@ -874,5 +880,5 @@
   "news_health_alerted": false,
   "topic_supply_alerted": false,
   "story_supply_alerted": true,
-  "quota_pressure_alert_date": "2026-12-26"
+  "quota_pressure_alert_date": "2026-12-29"
 }
