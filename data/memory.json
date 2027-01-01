@@ -802,6 +802,12 @@
       "format": "vocab_spotlight",
       "date": "2026-12-30",
       "source": "review"
+    },
+    {
+      "topic": "Family: sister",
+      "format": "micro_scene",
+      "date": "2027-01-02",
+      "source": "review"
     }
   ],
   "avoid": [
@@ -811,6 +817,7 @@
     "مثال گرامری خشک بدون قلاب/شوخی/تعامل"
   ],
   "successful_patterns": [
+    "quiz_high: خیلیا وقتی می‌خوان بگن «به پدرش وابسته‌ام» از «depend to» استفاده می‌کنن، ولی در",
     "quiz_high: خیلیا می‌گن \"I'm afraid from spiders\" اما این درست نیست. جمله درست اینه: \"I am a",
     "quiz_high: کدوم گزینه برای جای خالی این جمله درسته؟ (گرامر این هفته رو یادته؟)\n\n\"Sarah is m",
     "quiz_high: خیلیا این دو تا فعل پرکاربرد رو با هم قاطی می‌کنن! برای گفتن «داری اشتباه می‌کنی",

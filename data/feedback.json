@@ -152,5 +152,12 @@
     "notes": "نظرسنجی «این هفته گرامر گذشته ساده رو تمرین کردیم! توی این جمله کدوم کلمه درسته؟\n\n\"Yesterday, my father ________ a new car.\"» با 0 رأی بسته شد. توزیع آرا: bought=0، buy=0، buyed=0، buys=0",
     "date": "2026-12-26",
     "source": "auto_poll_harvest"
+  },
+  {
+    "post_title": "خیلیا وقتی می‌خوان بگن «به پدرش وابسته‌ام» از «depend to» استفاده می‌کنن، ولی درستش «depend on» هست.",
+    "notes": "نظرسنجی «خیلیا وقتی می‌خوان بگن «به پدرش وابسته‌ام» از «depend to» استفاده می‌کنن، ولی درستش «depend on» هست.» با 1 رأی بسته شد. درصد پاسخ درست: 100٪. توزیع آرا: depend on=1، depend to=0، depend of=0، depend at=0",
+    "date": "2027-01-02",
+    "source": "auto_poll_harvest",
+    "correct_rate": 100.0
   }
 ]

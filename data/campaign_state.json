@@ -1,31 +1,11 @@
 {
-  "week_start": "2026-12-26",
-  "theme_category": "Vocabulary",
+  "week_start": "2027-01-02",
+  "theme_category": "Grammar",
   "posts_this_week": [
     {
-      "date": "2026-12-26",
+      "date": "2027-01-02",
       "format": "micro_scene",
-      "title": "Body part: ear"
-    },
-    {
-      "date": "2026-12-29",
-      "format": "spot_mistake",
-      "title": "Depend on (not depend to)"
-    },
-    {
-      "date": "2026-12-30",
-      "format": "illustrated_pun",
-      "title": "Keep an eye on"
-    },
-    {
-      "date": "2026-12-30",
-      "format": "vocab_spotlight",
       "title": "Family: sister"
-    },
-    {
-      "date": "2027-01-01",
-      "format": "quiz",
-      "title": "کوییز: Family: sister, Keep an eye on, Depend on (not depend to)"
     }
   ]
 }
